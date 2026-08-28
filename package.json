@@ -1,0 +1,13 @@
+{
+  "name": "tiktok-live-relay",
+  "version": "1.0.0",
+  "description": "TikFinity -> Roblox Live Relay",
+  "main": "relay.js",
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}
